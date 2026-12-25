@@ -1,4 +1,5 @@
 {
+  "trailingSlash": false,
   "redirects": [
     { "source": "/source", "destination": "https://github.com/SovietBread171/lenivins-test", "permanent": false },
     { "source": "/source/:path*", "destination": "https://github.com/SovietBread171/lenivins-test", "permanent": false }
