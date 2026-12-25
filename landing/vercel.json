@@ -1,0 +1,13 @@
+{
+  "redirects": [
+    { "source": "/source", "destination": "https://github.com/SovietBread171/lenivins-test", "permanent": false },
+    { "source": "/source/:path*", "destination": "https://github.com/SovietBread171/lenivins-test", "permanent": false }
+  ],
+  "headers": [
+    { "source": "/(.*)", "headers": [
+      { "key": "X-Content-Type-Options", "value": "nosniff" },
+      { "key": "Referrer-Policy", "value": "no-referrer" },
+      { "key": "Content-Security-Policy", "value": "default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; frame-ancestors 'none'" }
+    ]}
+  ]
+}

@@ -1,0 +1,26 @@
+[Unit]
+Description=LENIVINS test task — Telegram bot saving e-mails to Google Sheets (Задача 2)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/lenivins-bot
+EnvironmentFile=/opt/lenivins-bot/bot.env
+ExecStart=/usr/bin/python3 /opt/lenivins-bot/bot.py
+Restart=always
+RestartSec=5
+StandardOutput=journal
+StandardError=journal
+# Боту не нужны права root и запись куда-либо, кроме своего каталога
+User=lenivinsbot
+Group=lenivinsbot
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/opt/lenivins-bot
+MemoryMax=256M
+
+[Install]
+WantedBy=multi-user.target
