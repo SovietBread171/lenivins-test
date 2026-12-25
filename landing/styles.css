@@ -1304,3 +1304,7 @@ body.deck-ready .slide::-webkit-scrollbar-thumb { background: rgba(255, 255, 255
 @media (max-width: 640px) {
   .stat__sizer { font-size: 12px; line-height: 1.45; }
 }
+
+@media (max-width: 640px) {
+  #hero .lead { padding-inline-end: 10px; }
+}
